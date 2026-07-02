@@ -1,5 +1,5 @@
 <?php
     echo "Hello git hub";
-    echo "KUY";
-
+    echo "n";
+    echo "i";
 ?>
